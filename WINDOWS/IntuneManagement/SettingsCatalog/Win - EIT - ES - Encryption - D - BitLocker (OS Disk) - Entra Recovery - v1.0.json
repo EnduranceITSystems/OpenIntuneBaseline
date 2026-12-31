@@ -369,7 +369,12 @@
     }
   ],
   "templateReference": {
-    "templateId": "46ddfc50-d10f-4867-b852-9434254b3bff_1"
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationPolicyTemplateReference",
+    "templateId": "46ddfc50-d10f-4867-b852-9434254b3bff_1",
+    "templateFamily@odata.type": "#microsoft.graph.deviceManagementConfigurationTemplateFamily",
+    "templateFamily": "endpointSecurityDiskEncryption",
+    "templateDisplayName": "BitLocker",
+    "templateDisplayVersion": "Version 1"
   },
   "name": "Win - EIT - ES - Encryption - D - BitLocker (OS Disk) - Entra Recovery - v1.0",
   "description": "EITID:fd2d1017-91af-4bc0-87cf-7ec64069cb0b | Based on OIB BitLocker OS Disk v3.7. Require recovery password backup before enabling encryption on Entra joined devices."
